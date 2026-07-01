@@ -1,0 +1,13 @@
+{
+  "robot_id": 312445,
+  "battery_percentage": 42,
+  "online_status": true,
+  "current_location": "New Orleans",
+  "sensor readings": {
+    "sensors": "!currently inactive!"
+  },
+  "active_tasks": [
+    "recharge battery",
+    "sleep updates"
+  ]
+}

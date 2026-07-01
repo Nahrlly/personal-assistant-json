@@ -1,0 +1,17 @@
+{
+  "student_name": "Emile",
+  "grade_level": 10,
+  "favorite_subjects": ["math", "chemistry", "neuroscience"],
+  "uses_voice_mode": false,
+  "daily_study_minutes": {
+    "easy_class": "none :(",
+    "semi_challenging_class": "up to 45 minutes",
+    "hard_course": "up to 5 hours"
+  },
+  "favorite_tools": ["calender", "weather", "notes"],
+  "preferences": {
+    "response_style": "random and complex",
+    "include_examples": true,
+    "max_answer_length": "long"
+  }
+}
